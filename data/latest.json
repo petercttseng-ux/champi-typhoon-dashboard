@@ -32,12 +32,6 @@
  "news": {
   "tw": [
    {
-    "title": "曾發表「斬首論」 中國駐大阪總領事薛劍離任回國 - Now 新聞",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oNkJzVkJQR0RyaXJZQm51OUpaX3ZteTJuZ25ZTEc5eDQtakVQOWkxVUhhaE1Ed1hjV3hKeW1yaXdncXA4cVZ0dmFERHFGRVZGTkhEX1huaWRWbmhLZ096M0g3eEo3WVJkNFhqWDZtZw?oc=5",
-    "source": "Now 新聞",
-    "time": "2026-11-30T17:46:47+08:00"
-   },
-   {
     "title": "颱風薔琵逼近！週五前快完成防漏3檢查　風後48小時是「看屋抓漏」關鍵 - 三立新聞",
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrclZRNjZQRlBXb2RtVldkTlBvZTY1amdyN0lvX3BlQ1huNGloeHlXb0pFTUFtUXhoUWM4QjhuOWxvV1JoUGZsbdIBTEFVX3lxTE5vOGFGTkRWbVE5eXZLNC1wbTItV2lLUUdyb1VPeFJIS0FDUzRfdTRKa2pfcGtyc3BCNXVXQnRHMkI2Z3MzSFhFdk9hVTM?oc=5",
     "source": "三立新聞",
@@ -96,6 +90,12 @@
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlc0NHTUxQTkpoQ3kyMkkwaUFnSHZya1J6RlpyeG5lRnhDa3psYWhoV3h5OUdDN2xqbmtiZlp6bkQ2TFFOQ2FhddIBTEFVX3lxTE95SDBXRWQ1UkwxSGZHdW9CVVVQempMeVJrUWhFMktTWXdudlBVWGFYaHhVOUt4b1l6R0x4SUwwS2VybEttS0c0bnlRU2U?oc=5",
     "source": "三立新聞",
     "time": "2026-11-29T00:12:48+08:00"
+   },
+   {
+    "title": "風速監測與預警 - NCDR Watch",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5MjlmcWJtc1NlUUVwMVBvY0hTdmFmemNrN1JNcU9DM0l3emhfbFBqcEhKd25HMVZGVUZyOGtNRF83WVpqNzkxaW1LZVZBdDZGbjhhUHlOclRKb29YTmZxUA?oc=5",
+    "source": "NCDR Watch",
+    "time": "2026-11-28T16:00:00+08:00"
    }
   ],
   "fish": [],
@@ -135,20 +135,32 @@
     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNb2NuTDl0RlJOM01JclZPTFdsc1VMNjJ6aTBKSjBTTk1BSXJUZTcwREdKX190NDZqUmRfNEJOUUI2dGljZ0wyNDhHcjFEZDc0TE5fX0Nnc09DMnFadUI0cEtVMWE5UnZUay1sc1k1S053RzZ2ZkdWUjJ2MmdVY28xTjljSUQ0ODkwOGZzQ2EybWd2Zlp6S2hzc1hBUTRLbkZWX0ZYR05uWkhKSmJSZjFjUEE5TTJXNU1qX1RUUUJ3ZEFnUW5PREFFQmF0a0RLYTE3Y1U0VWRWYlRyX1ZtRl9ITFZfZy1XYldvYnlvRk8wRHlOU1FBeGZ2ZWZwWU9zazJNVkpKWEpERUhOTndtS3FxdE45SzEyTk1XRGZKbkN3TQ?oc=5",
     "source": "TVB",
     "time": "2026-11-28T20:03:35+08:00"
-   },
-   {
-    "title": "台灣九合一選舉投票 台北市長選舉成焦點之一 - TVB",
-    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNOGkxeGZzVkw5VDIxaVduYzVqeXNmcGRQbDQyeF9kNjF5d0lmNjBsSHpRU21yRmVPVHRwOWtyT0N4S1dmMVFyeUltc085TWxFdFpDQzYzeWhGZHN5YkRNV2VmckJyTWxCVFpJbUZWUFk4WWhGREEtRF9VTHVqV09oWTJNYlhNc24wYURWc1hUc2xIN1lISDFjU2dXT3N1cUdSSUJXSENPb3lzb2FzekNkblk1ZU9HSHBYNUtRZ3E5VUtZUG5ES3hUZ2xfMXF1N2R1eTluRlpwYzhPd0F4MEpHX2V2TTVkNTJuNklTeHI2ZGt4RlF4cEF3YXl1dy05ZXFzQWZtVHk0ZXQ3VGRtRlpoUmZTbzJNdE9KVHhrc0hCbU5INU5yRDlmOGtQVF9PamtDNXpJTGhoRQ?oc=5",
-    "source": "TVB",
-    "time": "2026-11-28T12:19:00+08:00"
    }
   ],
   "en": [
    {
-    "title": "Vessel Delays Left 3 Million TEUs Out of Reach in October - WWD",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1IwRFl6WGV2NEFzdXlBd1dMenBCM2YxdXN6alRjNi1wMXlNOXZQQm1uNnU2UFZVNWpmaGkyb2RhZ1JZNl9Ma2hEV3VYVTl3LU8wcEVBdld0R3Z4V3VHNmdueGVrd3hWdXZLMktvdnVyeE1rNHprdW9SM3hGRmsxMWtIRy1oUGFVa3JScjktX0F1bzhIN1JzelhlRlNjWldnVFhDQ2MwbGN2X2pVRzd6WkRlOEVDYzBmTGVUZg?oc=5",
-    "source": "WWD",
-    "time": "2026-12-01T05:49:45+08:00"
+    "title": "Battle over DC's East Potomac Park intensifies as golfers return after storm - FOX 5 DC",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmlVaWxrRFFHSFBfZk11N0JTN2NKemgtNmdGeHdIZVFCZ0NsRWYwUkhpMzJ1UGszMk9aV0ZUS01oeEFRWkQ0SDlpZGhzSVVoS3dYck9uOUJFSWtTZUVoNmZod3lhMVhxTWg5eTVLRzExTVRGYW5KeTlPTjBSQll5QTJUTDVJYzJxTjRXc1I3MGFycFplTmZsNDhn?oc=5",
+    "source": "FOX 5 DC",
+    "time": "2026-12-01T06:35:35+08:00"
+   },
+   {
+    "title": "Golfers return to East Potomac Park as battle over Trump's championship course overhaul heats up - FOX 5 DC",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wa21nU3RZczFBT2d5M3kzR1lEUFFDMUswWS0yc09pTWJLWkFpblZ3MjVibkREeW9lNkFQWlVzTDNDUkdWeUpPci1UMHlESjlyOVNNZ0xmeS1DUlJlQkHSAWNBVV95cUxOT2wwR2lNc1JCSWVYYVNDeU1LR1A1dDZPVWNpR1JfaFdyTmVxc0VyZEJRLU9KOEpjSk9XSjIwNEhlUE45RHRWMWtIbXJvMGZpMUhzeTN6aV9rZksyVkNidEpPVlk?oc=5",
+    "source": "FOX 5 DC",
+    "time": "2026-12-01T06:32:35+08:00"
+   },
+   {
+    "title": "The Rundown: State Championships - KOAT",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdU94QkYxazJ3Nk5hSlBUMERlUGZYbTRsTWNtMWRieTAtR0RJdVpWd0FLUTJMRGhmd0pwZmcxU1R2cjUwUGV3Nzh5VHc3Y2pIeUhWWXQ5MUgzQ0lET09PTG1nSmN4UU52X0tyYmI0RVV2T3luZ1hBdFBCNUhYVzg1YkF0V2NPU3hGUU1DOWFfem1KVmwwWGlSV0FVWmZTWkg2OVNuc25VRXBNQm92Y0c3NXJscURXWGlDb2RHSXF3?oc=5",
+    "source": "KOAT",
+    "time": "2026-12-01T01:29:00+08:00"
+   },
+   {
+    "title": "St Brigid’s storm into Paul McGirr final - Gaelic Life",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FOVhUMS1zN19mVi1NNTN0ekJ1Um12cVFDdXJpNmM0QU9uNTBWaGF1VG1QTHZqZFNpZVM3bFZkcnE4VmEwOFVSaDVYQmNEWFAtSnhYa3dpX1FDTzNTVS1LenZjbzNzSTA0R1BoU0pPcXBHUkE1cGxBbGVodWk?oc=5",
+    "source": "Gaelic Life",
+    "time": "2026-11-30T21:53:32+08:00"
    },
    {
     "title": "Indonesia: Two Tropical Cyclone Seeds Triggers High Waves, Downpours - Tempo.co English",
@@ -157,10 +169,22 @@
     "time": "2026-11-30T20:10:19+08:00"
    },
    {
+    "title": "ACC Football Championship new student ticket prices - The Miami Hurricane",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2ZDMDc4OGFJcG9pN2c0eE51NHROdlRNcUg4ajhmdWlqa05Cd1A5T2F2RERhWnlFNGlOV0I3OGZFaHlFZXlFT1Vzckk4Qm9wWDFxdUZoUjVVZTlKYlU0czFmUjlmdEN6TWlSak13UVhWbFE5bTBSa09RbExyX1cyRDBULWlRNGN1SVZhVlhPMGtSVXVpOXgzZw?oc=5",
+    "source": "The Miami Hurricane",
+    "time": "2026-11-30T04:46:18+08:00"
+   },
+   {
     "title": "Jeju Farming Ruined by El Nino Rain - 조선일보",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1JFLWl2cE4yRGd3dzIxRkNEYU5aWDl3MTk2b203RFc4YUZnUEVKLURINTY4UmE1UTZlTENUN2wtSE9CVU5Yc1kxOEdZbVlTMU45V3hCR21maFRPYTk5eTBacVczNnRsczNMUXk4UmwybXNjRlI5MWNpSl9HNlZyNVBheEZ4MTVv?oc=5",
     "source": "조선일보",
     "time": "2026-11-30T04:32:31+08:00"
+   },
+   {
+    "title": "Lerumo Lions storm back to the summit after Magesi FC rout - FARPost ZA",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWd2SUhESDNKd2oyMkctTExSemVfdmNzeTNkSmlTcUxDMklUenNrYjRJUHdnaGtYd1Zub2xOUlRRM1FGd1drcnVZTFpPek5aQ1lqamhFLUFsV3BpbWZWakxlcTZsWUZvZXZfZHdsVXhMV0REbGpaQUJObE5OVWY0VU1DdFVRVlhPcFVMQ0pNRTlaODQ0N1M0?oc=5",
+    "source": "FARPost ZA",
+    "time": "2026-11-29T17:17:55+08:00"
    },
    {
     "title": "DPP gains ground in Taiwan local elections; KMT keeps lead, Chiang Wan-an re-elected as Taipei City mayor, Taiwan votes to abolish nuclear-free policy, and more... - Rti 中央廣播電臺",
@@ -169,22 +193,46 @@
     "time": "2026-11-29T15:00:00+08:00"
    },
    {
-    "title": "US Thanksgiving Storms: Power Restored for 300,000 in New Jersey - Tempo.co English",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmppWVgwNjUtVXJXMXdEbVV0YUdtU2VNR1lBR2M4bjlYck5kbUZfY3lYTkhnYWc0S0F4dlh1WVlUQ0d1TDFpc3BDazBqTkN1TVZjS2YyWlRkVWJncUhBZDJmRUNMdTFBQVBNX0ZaS3BpT0k1Ym5rUmY4QWhkZDhXYjN2VDdUTGUzRnFqTTBwMW11YjcxekxXbWNn?oc=5",
-    "source": "Tempo.co English",
-    "time": "2026-11-28T14:30:00+08:00"
+    "title": "Storm cap off state title three-peat, perfect season with win over Volcano Vista - Rio Rancho Observer Home",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV2Y4V1ctYjU0Z25oM3JjTU11UXJyU2htNDZhcTdhUVZlek9OWVJSRkpULXNYM3VYX3dmaE8yd1FNbUpGOUtkUkEyLW9tOWdrdnBvOHhFVXNTMUhtbXdZWkFUUUZ4Y1VlM3hBNmxPYWMxUmY4d25vOFRYenlZNkdSMUZKX0x3eEJZRDNlM2xjYVp1ZUI4cW5QT25RMjlMZ1A2eDRoNUpHT2RYVUJFUjRla1lfRk5UcFFFdnl3Ry1R?oc=5",
+    "source": "Rio Rancho Observer Home",
+    "time": "2026-11-29T13:26:49+08:00"
    },
    {
-    "title": "Polls Open in Taiwan's Closely Watched Local Elections - Tempo.co English",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFEaW1VYXIwUjZyeUVnUUdMaC0yc2tKR2lmNWRJU051WWJ4Nkthbkt5LVdHdkdsZkhmNjVjRk5LQWdrN0g0UmZIRF9qdjlMZFFkMmZQMi0yc2o2VUhLYTY0V3JFb1ZZVGpCdEdSS0lRSmNuQmlqdWNCcDF6MVBBN3U5WWtMckV2c1BEc3dvRQ?oc=5",
-    "source": "Tempo.co English",
-    "time": "2026-11-28T11:37:43+08:00"
+    "title": "Central Wisconsin Storm lose Gobbler Cup championship game to Eau Claire, 4-2 - WSAW",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVBnVklvWWlFUEZNcmlsbml3NHhobEFpQ0xFQXB5TXZ6MFV3MlpIaHpwY1NfdUtMVXl3b0NEX0FKN1hzSDJUTTZBODl2MFlmenRHVWZzZ1oxVHphaDgyc0FMTTV3SEYya2lSeFJIYTZ6TmZHYi1KRW1oOUp3dWZyYWJraHdLNWxaZmJlc2I1Yi02Yl9fcEp0R2dRLUoyak5IZzJIWDhBMmZSQdIBvgFBVV95cUxQVFB0STVVazc5VWhHcndfRXVRUHZNeERIS3I4U1hjWGRNS0NCSTJDQ1B5QTlkR2d1TVQ2M0dWU1ZSSHFsSWIzV2hQWFVDWTF4M2JyZ2dGY19Fc3libzNXSTBwSzc3TjZ0WndLY2hRUW4wcGJaWTFZNVpudmQxLVJvOEhrV3lTb1lCR0I3ZlBrVWl2TXUtaXctSFBEclZ2OV9YTDZTR2hCaUIyMzVNUDZFQ0hvd01HR3ZVX1ZIdHhB?oc=5",
+    "source": "WSAW",
+    "time": "2026-11-29T13:16:00+08:00"
    },
    {
-    "title": "Taiwan counts votes in tight local elections as China watches closely - Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbUFjY285a0gzaUVMVWR1THYxVWN3ZjBSOEJaMk05NFp4Mlc3YW1YRXVFOXExcGdLZXMzMnctaS1mRFJOSVRjRmVsWW12d2NmYnRKMlNJSU9GbmJGR0NFU1I2YllaUS1VLUFpdktONzJlXzl1ZGpOeDg3OE5GNlgwQU15ZDYyU2xtV2t4dHAxWlpvUnczS0haWVlDMERmMjVDMEp5azF4clpNT0t2S3JoMXNuWkJVUkdDdy1sYVN6MTE3LVlUSUpNMGZvdFdqeHAtR1HSAdcBQVVfeXFMUDV0TU1Zc05qSDhjNWxxV2xrcVNMMzZLcFBCWGxRbGZnMmFhTmdDcWZTNUxFZmxVVFBXaXpkcTlWbXZpTFlyclN1eG4yd3Z5MWh1SkFPUWFZbE1lUnZ5ZURPSjhuUmw4WHMzc25kWTE4WFNiWmgyVk52NnlQV2lBUzJiWUlkRldod3BmNGw0LWVieXYxblpzRnlPN09lM0J3RU9jdGZtdHNQQm9NVzdMZU14RHoybFB4aUlDNlVJZlFBOHNxMzlVQ21BeDlwX2Znd1RYZ1JyX3M?oc=5",
-    "source": "Business Standard",
-    "time": "2026-11-28T11:09:50+08:00"
+    "title": "Typhoon Champi sweeps past Taiwan, leaving 1 dead, 500 injured - DD News",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWWNSaFZNcjhYTDl4QV9Da01qUGI3NC1DZTVpTWRDTzdLZVRpRHpNcGlzRXdLOEtaUGNXc3l6QnVnMTRZMUQ0R18xaDFRYmYzNF9HT1lza25OeUo1RG1aWEs0UXJ1SG80aDlzZERnM0lVQmpIbVpVUXlUajY2RnJmMUY4dUZwcC1uSC10TWphRQ?oc=5",
+    "source": "DD News",
+    "time": "2026-11-29T11:48:42+08:00"
+   },
+   {
+    "title": "Hockey: Indian Women creat history by winning Champions Trophy for fourth time | Akashvani News - News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFVkNk43YThzUGZ4dG01TFJEVmR0R2UydnYyT3VwQlUzUTIyeTRJd0VYUEJCZFNfLV9mSlExbUwya0pXUUpRV0VxWVJ2WmRhcV9IRTBudGNYQWhULURNc0Y1OWl5cl9KZUxXeU9VanJSSGI3SzFrVVhZaVpKWGE1QWxvQTZKWU1ZT0JIMzVBbVpWVEU?oc=5",
+    "source": "News On AIR",
+    "time": "2026-11-29T00:44:00+08:00"
+   },
+   {
+    "title": "Tanvi stuns Unnati to storm into Syed Modi final - Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2YyQ3E2dkdZM2YxVkl3QzFaNDFES1h2VklCbVJXZ1pwOEtDMGhRd3ZNWWlLSkpKQXpIRXpkbXVkd2RNSmx3LTZza2JSY1d3X3pyRzdZTnQyS3gtOVhfUGcxUHE5bDhOM1g4OWFncEVKei1ZNFR1bEt0SG93NnprQzJQeW5FZURWTXBDcE54YUx1bXkycWxoTTJpTi1JQmNzdmg1b1dvSC1EUdIBrAFBVV95cUxPQklTVm1hOTdmaGxDVWlzLWpGR2NoWnkyYUwyR1RMdTBJZmJNZExYNXhPcGlTVkIxZnpZWVNUVDV3Nl81NFN6MXNGSGZ2S0ZKWVRBWW03NjY4QlVvYXRIdkJWLTBMOHE5RDUzenJOTWF0dVN6LXIxYkRMcTNGMW8xdDVyTmcyUGJzc3hXQlZSdm1iWVFrazFENUFuMEJyV0gzRDgxeEVYOHlsSUp1?oc=5",
+    "source": "Rediff.com",
+    "time": "2026-11-28T20:18:17+08:00"
+   },
+   {
+    "title": "New Mexico High School Football: State Championship Saturday Recaps & Top Players - On3",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEhYZnpCaTlFNU5kSGpUZmRhZXUtdmNTSnZPcFhvdktFXzgwNTk2YUE3QUNFQ2tLX2pVdEV4Z2Y1b2lXOC1GLVQxZ1d4cmFaQmRDZVA3YkgyMFdoOHF0ZlBkMXRrdjdmWUh4eDE3WlFkeTNaVHMzaFBmVWNqT3pqVlNMTDVFRm1uYkFid1FNTXlMMzlEYkE0ZE91bm05MVZrMERyZ2F5MEZKS0xROW9rV1FFc0NFXzZpazVR?oc=5",
+    "source": "On3",
+    "time": "2026-11-28T16:00:00+08:00"
+   },
+   {
+    "title": "India Storm Into Women's Asian Champions Trophy Final With Dominant 6-2 Win Over Malaysia - boldnewsonline.com",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0FrWUNVMkFhMnJxY0RpREU0YVozUGlNNll5MXVLSzFaYUJRdlREWjJ4WExYRlJHZ2RybE9reklpSXAwcVBHcHVWMkxkVjdrcGE4WVV5Rno4aGd6RjBqcjZEdTR2M3J6TDdvZHl5d2hQMGhCaDhKY3RjZnNoOS1YWlFKbjZtcEJLQzFqU1lUek80YVhxX0lBbThyUHhuR0JWUUVKLU1kOXVhX0RiTUl0WjNmNU9JLWFoVFJRWA?oc=5",
+    "source": "boldnewsonline.com",
+    "time": "2026-11-28T15:59:46+08:00"
    }
   ],
   "jp": [
@@ -202,7 +250,7 @@
    }
   ]
  },
- "updated": "2026-12-01T07:44:16+08:00",
+ "updated": "2026-12-01T14:45:01+08:00",
  "status": {
   "cwa": "ok",
   "jma": "empty",
