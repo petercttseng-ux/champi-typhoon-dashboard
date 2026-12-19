@@ -32,6 +32,12 @@
  "news": {
   "tw": [
    {
+    "title": "班朗生成！太平洋「3颱共舞」對台影響曝光 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00ZTJQa1dfdG9QRUxKX1lzc0FHc3ZXLUppeVBZRFNxV2hfVFc5VzhQZnBYYlZVSWgyMGVncklrVF9UamM2cy1PYTh1SU5QWUlBUFIw?oc=5",
+    "source": "三立新聞",
+    "time": "2026-12-19T21:43:18+08:00"
+   },
+   {
     "title": "嚴防薔琵颱風！賴清德坐鎮中央災害應變中心 - 三立新聞",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41S1o5WUZ2WHlrMUJMTnNDTm1pVWhrSE9vTG03SkViNzJSbExic1pxUHJBUkF0VzJ0RmdLaXhzbVNDVXpmaVdlLTBQeFJPZUZ4c0NZ?oc=5",
     "source": "三立新聞",
@@ -96,6 +102,12 @@
   ],
   "agri": [
    {
+    "title": "班朗生成！太平洋「3颱共舞」對台影響曝光 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00ZTJQa1dfdG9QRUxKX1lzc0FHc3ZXLUppeVBZRFNxV2hfVFc5VzhQZnBYYlZVSWgyMGVncklrVF9UamM2cy1PYTh1SU5QWUlBUFIw?oc=5",
+    "source": "三立新聞",
+    "time": "2026-12-19T21:43:18+08:00"
+   },
+   {
     "title": "今晨最低溫4℃！「週三再一波冷空氣報到」 - 三立新聞",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UazVKZk93eGJRTS1zdE01SXV2bmdMM08yVTZyNzA1N0VfSlVsR09BYlgwR0lvanFIblBoQWdldklZZGsxWkhiOHhUbHMxejVfY0NpUg?oc=5",
     "source": "三立新聞",
@@ -120,22 +132,10 @@
     "time": "2026-12-19T17:28:29+08:00"
    },
    {
-    "title": "這次躲不掉了？杜蘇芮北偏恐撲台 - 三立新聞",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TT1ZjYjlqdWdxN2pHSGVuSnRENjhCajBKVERuX3FVRE9MWldzdDk3eTlsdTQ4N2FnU3prZW1rTUZrMlNVOC1zcXFSVTE0RTVYMjZTYQ?oc=5",
-    "source": "三立新聞",
-    "time": "2026-12-19T13:49:55+08:00"
-   },
-   {
     "title": "薔琵變強又變大！是否直撲台灣？氣象署說明 - 三立新聞",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nanFQNmpuMDFib0MyTzV5MnR0QUZnTEZHMkpSTGpPeDVfODVhTFpTWWFocnlwVVExZDVNYWVRMHBHWnVqbXRMUUJDMmowcnFyY2xBaA?oc=5",
     "source": "三立新聞",
     "time": "2026-12-19T05:49:57+08:00"
-   },
-   {
-    "title": "瑪娃速度變快了！半個台灣成雨區 - 三立新聞",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83NjdYaTU4MF9YMm9fbXN4N1pBZ0pYbXRDYjEzdldYRE1YMzlOd3NDeWMtRGduTnMyTXpiTEh5VERKSURWdVg4a2doZ1dFc0ZWb282NA?oc=5",
-    "source": "三立新聞",
-    "time": "2026-12-18T19:54:44+08:00"
    }
   ],
   "en": [
@@ -209,7 +209,7 @@
    }
   ]
  },
- "updated": "2026-12-20T06:35:49+08:00",
+ "updated": "2026-12-20T06:57:57+08:00",
  "status": {
   "cwa": "ok",
   "jma": "empty",
