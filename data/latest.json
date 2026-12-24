@@ -32,10 +32,10 @@
  "news": {
   "tw": [
    {
-    "title": "屏東風域祭25日回歸 戴曉君、舒米恩等接力演出 - 放言Fount Media",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MdnJ5SnJTQ3QyWm80bnZvXzBBTkhOd0ttdzF3bHVXV25rZkREZmllOVRFellMRHY4U1FDemFCNzZxVFhWbDQ1Mmt4MU9ZdmE3U0E?oc=5",
-    "source": "放言Fount Media",
-    "time": "2026-12-23T16:19:35+08:00"
+    "title": "屏東風域祭25日回歸 戴曉君、舒米恩等接力演出|藝文臺灣 - 僑新聞",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94Z0pNZWVTeXZvY0dheTJIQ0UtVlBiYktLVXc2dVJWX0MtSHY2cXpZa3o1eko4a0pzYW9DSUZqLXlwR2E4VmFSX3FEaw?oc=5",
+    "source": "僑新聞",
+    "time": "2026-12-24T06:00:00+08:00"
    },
    {
     "title": "薔琵颱風逼近，臺南區農改場籲農友加強防災準備 - 農業知識入口網",
@@ -48,6 +48,12 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpX2JlYUdEaTFMU3JTS3pPOWhJQ2huN3hlV3Mtc3hYV2hNandFTXd2R2x5UXVHSWhIRUVoUGdVeFlQQzZhY0NRMjBVNVFWZHZPZlQ5V2lvR1dKV01qTFFzcm9pOUMtc3BuNmowVA?oc=5",
     "source": "Now 新聞",
     "time": "2026-12-23T07:43:25+08:00"
+   },
+   {
+    "title": "颱風薔琵逼近！週五前快完成防漏3檢查　風後48小時是「看屋抓漏」關鍵 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrclZRNjZQRlBXb2RtVldkTlBvZTY1amdyN0lvX3BlQ1huNGloeHlXb0pFTUFtUXhoUWM4QjhuOWxvV1JoUGZsbdIBTEFVX3lxTE5vOGFGTkRWbVE5eXZLNC1wbTItV2lLUUdyb1VPeFJIS0FDUzRfdTRKa2pfcGtyc3BCNXVXQnRHMkI2Z3MzSFhFdk9hVTM?oc=5",
+    "source": "三立新聞",
+    "time": "2026-12-22T22:43:27+08:00"
    },
    {
     "title": "颱風攪局！阮丹青從秋天唱到冬天 1/9 登 Billboard Live TAIPEI 開唱 - 洞見新聞網",
@@ -120,15 +126,15 @@
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90UmdpdVk4ajJNeWw0anNqRWo0WklPMVdEbG5tbi0yWG9XQTRJcnZwWHQxeUZ4SGotVmlFODdWR21hUS1oNUpZVFlZaEo0bVE?oc=5",
     "source": "公視新聞",
     "time": "2026-12-21T16:00:00+08:00"
-   },
-   {
-    "title": "全球資訊網- 新聞與公告- 本部新聞- 空軍C-130支援疏運協助外離島鄉親返臺 - 中華民國國防部- 全球資訊網",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zV3g4MjYxM1BOcVA2WWxUYXVoZy1ZR2ZGVjBKNXVJWWNlbVozVWxxdXpZLWZTMll2VTluV1R0Ynd5N1I3RHRCZjFLaFpnakpvMWlZR3hxeTR6MUlfVjRPbjZpWm5MTFFOXzBBSVhuTU0?oc=5",
-    "source": "中華民國國防部- 全球資訊網",
-    "time": "2026-12-21T10:02:50+08:00"
    }
   ],
   "fish": [
+   {
+    "title": "薔琵颱風逼近，臺南區農改場籲農友加強防災準備 - 農業知識入口網",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR05tZkJQWnVCT0EzQ2U5d3FTWUtUcnJWSzV4dm1fMEE3SG93Q3hCRUppNHd0T0dfRUNoRU9nZTRfTVNZejJCMzlXMWtkWm5GYVcxSnBKSFpmcVA5ZGRkTzJVZG5falV4Ui1lTHA1UVZ2OE9lbi1ZSGp0MkxTVS0teEFrYno0dw?oc=5",
+    "source": "農業知識入口網",
+    "time": "2026-12-23T08:55:18+08:00"
+   },
    {
     "title": "海納百川》強化漁業韌性 應對超級聖嬰（李武忠） - 中時新聞網",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LUjdvR0VKS0xnMmYyZGpCTHdvQThpWXpfV1Y5NVlrODY0eUhnUElFN3ptQmd2Y3hjeFFsVFNKeFhVbTQ3STZBUUt0NmFRYjdwNWxDM2Q1eW01cm85dk1xelRDUGctaGc?oc=5",
@@ -178,15 +184,15 @@
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FQ0hMUWVyMlY3VVpxcXBWNTA2TldEUVVFbi1nYnp1c2tRazhUellUc3RRMUpPR0s2a005RHBoM1RzWEZlQWk2T3dDRE5DTlZ1dGdXUg?oc=5",
     "source": "三立新聞",
     "time": "2026-12-22T00:36:30+08:00"
-   },
-   {
-    "title": "明天雨更猛「豪雨炸到這天」 氣象署說明 - 三立新聞",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tMGtsTWU4dkI2aHVIRkE0M3M4SzFqQmFwWWROWVpGclJzSVE1UzNmMlN3RU5jb0U4YXVyTllXVFZZWUxQQWtBdzNMb0pvelBpM2lR?oc=5",
-    "source": "三立新聞",
-    "time": "2026-12-21T10:17:12+08:00"
    }
   ],
   "en": [
+   {
+    "title": "One dead, 500 injured as Typhoon Champi sweeps Taiwan - www.thesenior.com.au",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzdNVV9UU0lrb01nT1JvRGZUdWpRZGQyemdDckJ4cmk0MkJiems1MkYtUVdIMHVmRTdqc0VwbWR1OU1yYjZsSm5aOU9pOTZyam11YmVXTmkxS2ozTUtiWW9fNE1hY2xNVFBtS3FSV0s3Y1J0MTUtUlJ4YlNpd1JCQVpNSFlHLUgtTUZJemZ6MGwwOUl0RjFRWWh4NUU?oc=5",
+    "source": "www.thesenior.com.au",
+    "time": "2026-12-23T22:50:10+08:00"
+   },
    {
     "title": "U.S. Naval Hospital Guam Weathers Storms, Maintains Operational Readiness Throughout 2026 - DVIDS",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVFSQldYTjkxNXR4bTV2eC12ZV9BTWFvQkhRVkkxbGcxT3lPRzgzX1gyOEJGNjB5RGlBWFhyVGZHRjM1NXNFQmt6T0k3SnRsR05MRGYzbWc1cWt2VEU3VXRKN2pPTHFlYkF5N0Vyb1FPVmFzNzdZNFNtZjU4VmUzUUVDMmdTWmtDT3VsX0tya0ljTURfTmNNbWp6QV9SYXEzZWx0TmsxVHU5anl6bGZhMmd2TnpLbW5iN2RXaHpaOU8?oc=5",
@@ -218,12 +224,6 @@
     "time": "2026-12-22T02:53:01+08:00"
    },
    {
-    "title": "Japan to simulate cyberattacks as PHP flaws roil global internet - DD News",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOE1hNEFzcGVpaWFDTjFVUFlBVkhXb0Z0b0ZwUl9qZ3pMamw3UkN6TFAyRVlkWGJydDhyQ1ZMRDRjeWpNRWg3RWF2a1NneVdOY2RPR2lzY19BaEtadkhROVVySGNqdURnLU1DZDY0d3FtTGF4eUlNRWpvbVd1RzhlVXVCWERJb1NHcW51N3RieWp0UUd6?oc=5",
-    "source": "DD News",
-    "time": "2026-12-21T22:36:41+08:00"
-   },
-   {
     "title": "Rapidly Intensifying North Pacific Cyclone - Substack",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MjAxTG5vUHVYTmlfTDZGNlByejhvd1ctMGkwVXA2NjhVcXVyWl9DdzBXLWZnZmxYelRCY2hQWXZOZHU3QXAzQTRiYnJLbmdwNVFOdVdpV1BPUEprbkZrczBKSzdJZk1wMUlFUW9iSUk2T2tvRmFNSjlSMA?oc=5",
     "source": "Substack",
@@ -239,7 +239,7 @@
    }
   ]
  },
- "updated": "2026-12-24T08:12:22+08:00",
+ "updated": "2026-12-24T10:50:18+08:00",
  "status": {
   "cwa": "ok",
   "jma": "empty",
