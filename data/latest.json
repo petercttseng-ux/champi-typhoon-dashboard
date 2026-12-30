@@ -98,13 +98,26 @@
     "time": "2026-12-27T23:43:20+08:00"
    }
   ],
-  "fish": [],
+  "fish": [
+   {
+    "title": "薔琵颱風遠離，臺東農改場籲請農友儘速復耕復建以減少損失 - 農業知識入口網",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzJ5SHkzU0hVdERpNzk0YUs1ZnVaMjBQZUxYMDVLZ0hZYndxU1Y2aXZfOVZub1FITVUwbllNX3o1Tkw2TVNadjNiUmNKSnhMamRTUHZQWlBLdk4wWGZudUlXNzdFbU51dWtJZnRwNENSNjdHSnNyTXh2dmFtNGZRSFNLaVlrQQ?oc=5",
+    "source": "農業知識入口網",
+    "time": "2026-12-30T13:34:58+08:00"
+   }
+  ],
   "agri": [
    {
     "title": "桃園願景微型展市府大廳登場結合互動裝置與市民互動- 地方 - 華視新聞網",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hOElBa09IYktNb2xUN3BpNFVMNHpEb1BETjlSRDE3enQyVmdJUnVDN1I2WTBVbGphN2JZSkpGR2FHSzQ3Si04M1V1RURvaHpXeEVoR1NfbDVxejRMNnpVTy1HNERBX1N1WXkzWURn?oc=5",
     "source": "華視新聞網",
     "time": "2026-12-30T14:54:06+08:00"
+   },
+   {
+    "title": "薔琵颱風遠離，臺東農改場籲請農友儘速復耕復建以減少損失 - 農業知識入口網",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzJ5SHkzU0hVdERpNzk0YUs1ZnVaMjBQZUxYMDVLZ0hZYndxU1Y2aXZfOVZub1FITVUwbllNX3o1Tkw2TVNadjNiUmNKSnhMamRTUHZQWlBLdk4wWGZudUlXNzdFbU51dWtJZnRwNENSNjdHSnNyTXh2dmFtNGZRSFNLaVlrQQ?oc=5",
+    "source": "農業知識入口網",
+    "time": "2026-12-30T13:34:58+08:00"
    },
    {
     "title": "雲彰7禽場、2200隻遭竊雲檢逮7嫌其中3人收押- 社會 - 華視新聞網",
@@ -133,16 +146,16 @@
     "time": "2026-12-30T18:24:06+08:00"
    },
    {
-    "title": "Air quality improving as PM2.5 hits eight-year low - Taipei Times",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95VVp1OUpOVUwtejNpWGJ6S21ncGZ3eDd1OE5hRTk3SFQtWGlFX3F6VkRIZVBpVTJBdC1NcFhEX2J5Z096blRfMnhjRmgyVFNQUG45U3pMT3g5aE9mNlp4VVpNY2ZobTNKTlB1M2VzZFhndWx6dWNZYUFn?oc=5",
-    "source": "Taipei Times",
-    "time": "2026-12-30T18:07:28+08:00"
-   },
-   {
     "title": "2026 in review: the year that was in Pacific news - RNZ",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3kxcDRzRm9qeXB0TnVNdW1aeVd2UmwtR2Q1Qk52cHpiZjV1c01KQmh3S3loVU96cndNTWJ4OE5ScDdBMXBKQjR3M01SbGttaG5BWEVyN2NsTHFkbC1nWk8wTENlRWtJTmdicEtGUy02X1piNVpnWVZtSklFSXZkV2VtaFVoMU01ODNxcmlaQjIwdGVvWHc?oc=5",
     "source": "RNZ",
     "time": "2026-12-30T09:34:20+08:00"
+   },
+   {
+    "title": "Air quality improving as PM2.5 hits eight-year low - Taipei Times",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95VVp1OUpOVUwtejNpWGJ6S21ncGZ3eDd1OE5hRTk3SFQtWGlFX3F6VkRIZVBpVTJBdC1NcFhEX2J5Z096blRfMnhjRmgyVFNQUG45U3pMT3g5aE9mNlp4VVpNY2ZobTNKTlB1M2VzZFhndWx6dWNZYUFn?oc=5",
+    "source": "Taipei Times",
+    "time": "2026-12-30T00:00:00+08:00"
    },
    {
     "title": "Trump’s Taiwan Remarks Trigger Alarm in Taipei, Opposition Demands Explanation - The Diplomatic Insight",
@@ -186,9 +199,10 @@
     "source": "Facebook",
     "time": "2026-12-28T10:25:37+08:00"
    }
-  ]
+  ],
+  "jp": []
  },
- "updated": "2026-12-30T19:21:00+08:00",
+ "updated": "2026-12-30T22:07:24+08:00",
  "status": {
   "cwa": "ok",
   "jma": "empty",
